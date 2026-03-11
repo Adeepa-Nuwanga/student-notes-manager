@@ -2,3 +2,5 @@ Java Basics
 - Variables
 - Loops
 - OOP
+- Arrays
+- Methods
